@@ -119,7 +119,7 @@ nav ul {
 .hero {
     position: relative;
     height: 50vh; /*tamanho do banner */
-    background-image: url(_img/background.png);
+    background-image: url(background.png);
     background-size: 1950px;
     background-position: center;
     background-repeat: no-repeat;
@@ -797,4 +797,5 @@ nav ul {
     color: #a8a8a8;
     padding: 30px;
     font-size: 0.8rem;    
+
 }

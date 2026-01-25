@@ -15,7 +15,7 @@ window.onload = () => {
         const divCard = document.createElement('div')
         cardElement.appendChild(divCard).innerHTML = `<div class="mini-cards-port">
                       <div class="card border-0 shadow-sm" style="width: 18rem; border-radius: 12px; overflow: hidden;">
-                        <a href="https://www.dallo.com.br/empreendimento/${arrayCard[i][0]}/" target="_blank"><img src="_img/${arrayCard[i][0]}.jpg" class="card-img-top" alt="Projeto 01${arrayCard[i][0]}"
+                        <a href="https://www.dallo.com.br/empreendimento/${arrayCard[i][0]}/" target="_blank"><img src="img/${arrayCard[i][0]}.jpg" class="card-img-top" alt="Projeto 01${arrayCard[i][0]}"
                         style="height: 200px; object-fit: cover;"></a>
                          <div class="card-body">
                            <h5 class="card-title fw-bold mb-1" style="color: #2d3436;">Ed. ${arrayCard[i][1]}</h5>

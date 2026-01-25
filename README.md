@@ -20,9 +20,10 @@ As an Architect with a proven track record in large-scale developments (such as 
 ## ⚙️ Backend & Database Configuration (Technical Note)
 **Note on Deployment:** Since **GitHub Pages** only supports static hosting, the PHP server-side processing and MySQL integration are configured for a **Local Development Environment**.
 
-- **Server Stack:** Local PHP/MySQL environment (EasyPHP/XAMPP).
+- **Server Stack:** Local PHP/MySQL environment (EasyPHP).
 - **Database Management:** Managed via PHPMyAdmin.
-- **Implementation:** The contact form is fully coded to communicate with a MySQL database named `formulario-arq`, targeting the `usuarios` table.
+- **Implementation:** The contact form is fully coded to communicate with a MySQL database named `formulario-arq`, targeting the `usuarios` table. 
+You can acces here:(./assets/Screenshot.png)
 - **Skills Demonstrated:** Connection strings, POST method handling, and Database Schema architecture.
 
 ## 🛠️ Key Features

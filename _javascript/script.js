@@ -1,4 +1,5 @@
 window.onload = () => {
+  alert("hahaha")
     for (i = 0; i < 10; i++) {
         var arrayCard = [
             ['sweden', 'Sweden', 'Itapema-SC', 'Em Execução'],
